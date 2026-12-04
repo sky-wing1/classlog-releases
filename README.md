@@ -10,7 +10,7 @@ ClassLog は鉄TeX に同梱されています。鉄TeX を使っていれば、
 鉄TeX を使わない Mac では、DMG から入れます。
 
 - 最新版: [Releases ページ](https://github.com/sky-wing1/classlog-releases/releases/latest) の `ClassLog_x.y.z_universal.dmg`
-- 現在の版（v1.3.14）: [ClassLog_1.3.14_universal.dmg](https://github.com/sky-wing1/classlog-releases/releases/download/v1.3.14/ClassLog_1.3.14_universal.dmg)
+- 現在の版（v1.3.15）: [ClassLog_1.3.15_universal.dmg](https://github.com/sky-wing1/classlog-releases/releases/download/v1.3.15/ClassLog_1.3.15_universal.dmg)
 
 Apple Silicon と Intel のどちらの Mac も同じ DMG で動きます。
 
@@ -107,7 +107,7 @@ ClassLogは起動時に新しい版があるかを確認し、あれば画面右
 
 1. 入力中の内容を保存します。
 2. `今すぐ更新`を押します。ダウンロードが終わるとアプリが自動で再起動します。
-3. 再起動後、サイドバーの下部に新しいバージョン番号（`v1.3.14`など）が表示されます。
+3. 再起動後、サイドバーの下部に新しいバージョン番号（`v1.3.15`など）が表示されます。
 
 `後で`を押すと、次回起動時にまた表示されます。
 手動で確認するときは、サイドバー下部の`更新を確認`を押します。サイドバーを折りたたんでいるときは、同じ位置の更新アイコンから開けます。
@@ -143,6 +143,10 @@ ClassLogは起動時に新しい版があるかを確認し、あれば画面右
 ## 不定期テストを授業報告書に載せる
 
 総復習テストなどの不定期テストは、実施週の授業報告書のプレビュー・PDF・印刷・手書き用用紙に表示されます。テスト欄と生徒表の確認テストの後ろに、クラス設定で決めた順で並びます。
+
+## 成績優秀者で同率11名以上の表示方法を選ぶ
+
+統計・講評画面の上部にある「同率11名以上」で、「同率に集約して表示」（既定・従来どおり「同率○名」に集約）と「全員の名前を表示」を切り替えられます。選択はこのMacに保存され、画面のランキングと講評用のLaTeX出力の両方に反映されます。
 
 ## 担当者名を変える
 
